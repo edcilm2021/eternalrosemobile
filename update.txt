@@ -42,5 +42,5 @@
 43|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-43/updatem.zip
 44|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-44/updatem.zip
 45|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-45/updatem.zip
-apk|79|https://github.com/edcilm2021/eternalrosemobile/releases/download/apk-79/EternalRoseMobile.apk
+apk|80|https://github.com/edcilm2021/eternalrosemobile/releases/download/apk-80/EternalRoseMobile.apk
 open
