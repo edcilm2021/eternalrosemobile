@@ -20,4 +20,5 @@ apk|97|https://github.com/edcilm2021/eternalrosemobile/releases/download/apk-97/
 57|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-57/updatem.zip
 58|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-58/updatem.zip
 59|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-59/updatem.zip
+60|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-60/updatem.zip
 open
