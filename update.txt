@@ -1,4 +1,4 @@
-apk|97|https://github.com/edcilm2021/eternalrosemobile/releases/download/apk-97/EternalRoseMobile.apk
+apk|98|https://github.com/edcilm2021/eternalrosemobile/releases/download/apk-98/EternalRoseMobile.apk
 1|https://github.com/edcilm2021/eternalrosemobile/releases/download/gamedata-1/gamedata1.zip https://github.com/edcilm2021/eternalrosemobile/releases/download/gamedata-1/gamedata2.zip
 3|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-3/updatem.zip
 35|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-35/updatem.zip
@@ -21,4 +21,5 @@ apk|97|https://github.com/edcilm2021/eternalrosemobile/releases/download/apk-97/
 58|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-58/updatem.zip
 59|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-59/updatem.zip
 60|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-60/updatem.zip
+61|https://github.com/edcilm2021/eternalrosemobile/releases/download/patch-61/updatem.zip
 open
